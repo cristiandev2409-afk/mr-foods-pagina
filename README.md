@@ -1,7 +1,8 @@
-# MR FOODS · Página pública (vista previa)
+# MR FOODS · Vista previa
 
-Copia estática de la página pública de MR FOODS, para verla en el navegador.
+Copia estática de MR FOODS para verla en el navegador.
 
-- Inicio, Cómo funciona, Para restaurantes, Restaurantes, Términos y Privacidad.
-- Es solo una muestra: el buscador y el formulario de registro funcionan en la versión publicada.
+- Página pública: Inicio, Cómo funciona, Para restaurantes, Restaurantes, Términos y Privacidad.
+- Restaurante de demostración «Sabor Demo»: su tienda y su panel (Inicio, Pedidos, Tomar pedido, Cocina, Carta, Inventario, Caja y Reportes).
+- Es solo para mirar: los botones, el buscador y el registro funcionan en la versión publicada.
 - Fotos de ambiente: Unsplash.

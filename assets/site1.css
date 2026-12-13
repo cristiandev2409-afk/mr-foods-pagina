@@ -1535,10 +1535,6 @@
     margin-top: calc(var(--spacing) * 16);
   }
 
-  .mt-24 {
-    margin-top: calc(var(--spacing) * 24);
-  }
-
   .mt-auto {
     margin-top: auto;
   }
@@ -1676,10 +1672,6 @@
 
   .aspect-\[4\/3\] {
     aspect-ratio: 4 / 3;
-  }
-
-  .aspect-\[4\/5\] {
-    aspect-ratio: 4 / 5;
   }
 
   .aspect-\[5\/4\] {
@@ -1936,6 +1928,10 @@
 
   .min-h-\[4\.25rem\] {
     min-height: 4.25rem;
+  }
+
+  .min-h-\[4rem\] {
+    min-height: 4rem;
   }
 
   .min-h-\[5\.5rem\] {
@@ -2248,6 +2244,10 @@
 
   .shrink-0 {
     flex-shrink: 0;
+  }
+
+  .basis-60 {
+    flex-basis: calc(var(--spacing) * 60);
   }
 
   .basis-\[calc\(100\%-4\.5rem\)\] {
@@ -3608,6 +3608,16 @@
     }
   }
 
+  .bg-white\/\[0\.02\] {
+    background-color: #ffffff05;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .bg-white\/\[0\.02\] {
+      background-color: color-mix(in oklab, var(--color-white) 2%, transparent);
+    }
+  }
+
   .bg-white\/\[0\.03\] {
     background-color: #ffffff08;
   }
@@ -4407,10 +4417,6 @@
     font-size: clamp(2.1rem, 1.5rem + 3vw, 4rem);
   }
 
-  .text-\[clamp\(2\.5rem\,1\.8rem\+3vw\,4rem\)\] {
-    font-size: clamp(2.5rem, 1.8rem + 3vw, 4rem);
-  }
-
   .text-\[clamp\(2\.25rem\,1\.6rem\+2vw\,3\.25rem\)\] {
     font-size: clamp(2.25rem, 1.6rem + 2vw, 3.25rem);
   }
@@ -5013,11 +5019,6 @@
       translate: var(--tw-translate-x) var(--tw-translate-y);
     }
 
-    .group-hover\:translate-x-1:is(:where(.group):hover *) {
-      --tw-translate-x: var(--spacing);
-      translate: var(--tw-translate-x) var(--tw-translate-y);
-    }
-
     .group-hover\:scale-110:is(:where(.group):hover *) {
       --tw-scale-x: 110%;
       --tw-scale-y: 110%;
@@ -5031,10 +5032,6 @@
 
     .group-hover\:scale-\[1\.06\]:is(:where(.group):hover *) {
       scale: 1.06;
-    }
-
-    .group-hover\:scale-\[1\.07\]:is(:where(.group):hover *) {
-      scale: 1.07;
     }
 
     .group-hover\:border-ember:is(:where(.group):hover *) {
@@ -5149,16 +5146,6 @@
   @media (hover: hover) {
     .hover\:border-ember:hover {
       border-color: var(--color-ember);
-    }
-
-    .hover\:border-ember\/60:hover {
-      border-color: #f39a1e99;
-    }
-
-    @supports (color: color-mix(in lab, red, red)) {
-      .hover\:border-ember\/60:hover {
-        border-color: color-mix(in oklab, var(--color-ember) 60%, transparent);
-      }
     }
 
     .hover\:border-gold\/35:hover {
@@ -5285,6 +5272,10 @@
 
     .hover\:text-bone:hover {
       color: var(--color-bone);
+    }
+
+    .hover\:text-danger:hover {
+      color: var(--color-danger);
     }
 
     .hover\:underline:hover {
@@ -5492,10 +5483,6 @@
 
     .sm\:aspect-\[4\/3\] {
       aspect-ratio: 4 / 3;
-    }
-
-    .sm\:aspect-\[5\/4\] {
-      aspect-ratio: 5 / 4;
     }
 
     .sm\:\!h-24 {
@@ -5784,11 +5771,6 @@
       text-align: right;
     }
 
-    .sm\:text-2xl {
-      font-size: var(--text-2xl);
-      line-height: var(--tw-leading, var(--text-2xl--line-height));
-    }
-
     .sm\:text-3xl {
       font-size: var(--text-3xl);
       line-height: var(--tw-leading, var(--text-3xl--line-height));
@@ -5797,10 +5779,6 @@
     .sm\:text-base {
       font-size: var(--text-base);
       line-height: var(--tw-leading, var(--text-base--line-height));
-    }
-
-    .sm\:text-\[0\.95rem\] {
-      font-size: .95rem;
     }
 
     .sm\:text-\[0\.8125rem\] {
@@ -5945,10 +5923,6 @@
 
     .lg\:mt-2 {
       margin-top: calc(var(--spacing) * 2);
-    }
-
-    .lg\:mt-32 {
-      margin-top: calc(var(--spacing) * 32);
     }
 
     .lg\:line-clamp-4 {

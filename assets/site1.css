@@ -4201,6 +4201,10 @@
     padding-left: calc(var(--spacing) * 8);
   }
 
+  .pl-9 {
+    padding-left: calc(var(--spacing) * 9);
+  }
+
   .pl-10 {
     padding-left: calc(var(--spacing) * 10);
   }
@@ -4277,6 +4281,10 @@
 
   .text-\[0\.9rem\] {
     font-size: .9rem;
+  }
+
+  .text-\[0\.45em\] {
+    font-size: .45em;
   }
 
   .text-\[0\.72rem\] {
@@ -4393,6 +4401,14 @@
 
   .text-\[clamp\(1\.75rem\,1\.2rem\+2vw\,3rem\)\] {
     font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem);
+  }
+
+  .text-\[clamp\(2\.1rem\,1\.5rem\+3vw\,4rem\)\] {
+    font-size: clamp(2.1rem, 1.5rem + 3vw, 4rem);
+  }
+
+  .text-\[clamp\(2\.5rem\,1\.8rem\+3vw\,4rem\)\] {
+    font-size: clamp(2.5rem, 1.8rem + 3vw, 4rem);
   }
 
   .text-\[clamp\(2\.25rem\,1\.6rem\+2vw\,3\.25rem\)\] {
@@ -4584,6 +4600,16 @@
 
   .text-bone-soft {
     color: var(--color-bone-soft);
+  }
+
+  .text-bone\/50 {
+    color: #f5f1ea80;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .text-bone\/50 {
+      color: color-mix(in oklab, var(--color-bone) 50%, transparent);
+    }
   }
 
   .text-bone\/75 {
@@ -5646,6 +5672,10 @@
 
     .sm\:gap-5 {
       gap: calc(var(--spacing) * 5);
+    }
+
+    .sm\:self-start {
+      align-self: flex-start;
     }
 
     .sm\:rounded-3xl {

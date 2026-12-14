@@ -1593,6 +1593,10 @@
     margin-bottom: calc(var(--spacing) * 2);
   }
 
+  .mb-2\.5 {
+    margin-bottom: calc(var(--spacing) * 2.5);
+  }
+
   .mb-3 {
     margin-bottom: calc(var(--spacing) * 3);
   }
@@ -1834,6 +1838,10 @@
 
   .h-52 {
     height: calc(var(--spacing) * 52);
+  }
+
+  .h-56 {
+    height: calc(var(--spacing) * 56);
   }
 
   .h-60 {
@@ -2256,6 +2264,10 @@
     min-width: calc(var(--spacing) * 6);
   }
 
+  .min-w-7 {
+    min-width: calc(var(--spacing) * 7);
+  }
+
   .min-w-8 {
     min-width: calc(var(--spacing) * 8);
   }
@@ -2387,6 +2399,14 @@
 
   .list-none {
     list-style-type: none;
+  }
+
+  .auto-cols-fr {
+    grid-auto-columns: minmax(0, 1fr);
+  }
+
+  .grid-flow-col {
+    grid-auto-flow: column;
   }
 
   .grid-cols-1 {
@@ -2591,6 +2611,10 @@
 
   .gap-x-2 {
     column-gap: calc(var(--spacing) * 2);
+  }
+
+  .gap-x-2\.5 {
+    column-gap: calc(var(--spacing) * 2.5);
   }
 
   .gap-x-3 {
@@ -2855,6 +2879,15 @@
 
   .\!border-danger {
     border-color: var(--color-danger) !important;
+  }
+
+  .\!border-ember {
+    border-color: var(--color-ember) !important;
+  }
+
+  .border-\[\#f5d08a\]\/25 {
+    border-color: #f5d08a40;
+    border-color: lab(85.5416% 6.81227 39.7745 / .25);
   }
 
   .border-\[\#f5d08a\]\/30 {
@@ -3181,6 +3214,21 @@
     }
   }
 
+  .\!bg-ember\/15 {
+    background-color: #f39a1e26 !important;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .\!bg-ember\/15 {
+      background-color: color-mix(in oklab, var(--color-ember) 15%, transparent) !important;
+    }
+  }
+
+  .bg-\[\#1a73e8\]\/20 {
+    background-color: #1a73e833;
+    background-color: lab(48.775% 9.68724 -67.4702 / .2);
+  }
+
   .bg-\[\#1a1815\] {
     background-color: #1a1815;
   }
@@ -3224,9 +3272,19 @@
     background-color: lab(85.5416% 6.81227 39.7745 / .1);
   }
 
+  .bg-\[\#f5d08a\]\/15 {
+    background-color: #f5d08a26;
+    background-color: lab(85.5416% 6.81227 39.7745 / .15);
+  }
+
   .bg-\[\#f5d08a\]\/\[0\.06\] {
     background-color: #f5d08a0f;
     background-color: lab(85.5416% 6.81227 39.7745 / .06);
+  }
+
+  .bg-\[\#f5d08a\]\/\[0\.07\] {
+    background-color: #f5d08a12;
+    background-color: lab(85.5416% 6.81227 39.7745 / .07);
   }
 
   .bg-\[\#ff6b5e\] {
@@ -4088,6 +4146,10 @@
     padding-block: calc(var(--spacing) * 24);
   }
 
+  .pt-0\.5 {
+    padding-top: calc(var(--spacing) * .5);
+  }
+
   .pt-1 {
     padding-top: var(--spacing);
   }
@@ -4200,8 +4262,16 @@
     padding-bottom: calc(var(--spacing) * 3);
   }
 
+  .pb-3\.5 {
+    padding-bottom: calc(var(--spacing) * 3.5);
+  }
+
   .pb-4 {
     padding-bottom: calc(var(--spacing) * 4);
+  }
+
+  .pb-5 {
+    padding-bottom: calc(var(--spacing) * 5);
   }
 
   .pb-6 {
@@ -4591,6 +4661,11 @@
     letter-spacing: -.035em;
   }
 
+  .tracking-\[0\.06em\] {
+    --tw-tracking: .06em;
+    letter-spacing: .06em;
+  }
+
   .tracking-\[0\.08em\] {
     --tw-tracking: .08em;
     letter-spacing: .08em;
@@ -4629,12 +4704,20 @@
     white-space: pre-wrap;
   }
 
+  .text-\[\#5f584f\] {
+    color: #5f584f;
+  }
+
   .text-\[\#6f685e\] {
     color: #6f685e;
   }
 
   .text-\[\#8a8178\] {
     color: #8a8178;
+  }
+
+  .text-\[\#8ab4f8\] {
+    color: #8ab4f8;
   }
 
   .text-\[\#8f877c\] {

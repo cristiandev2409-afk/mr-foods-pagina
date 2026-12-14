@@ -1291,6 +1291,10 @@
     bottom: 0;
   }
 
+  .bottom-3 {
+    bottom: calc(var(--spacing) * 3);
+  }
+
   .bottom-4 {
     bottom: calc(var(--spacing) * 4);
   }
@@ -3254,6 +3258,10 @@
     }
   }
 
+  .bg-\[\#1a73e8\] {
+    background-color: #1a73e8;
+  }
+
   .bg-\[\#1a73e8\]\/20 {
     background-color: #1a73e833;
     background-color: lab(48.775% 9.68724 -67.4702 / .2);
@@ -4845,6 +4853,10 @@
 
   .text-\[\#8f877c\] {
     color: #8f877c;
+  }
+
+  .text-\[\#17150f\] {
+    color: #17150f;
   }
 
   .text-\[\#b4ab9f\] {
@@ -7201,6 +7213,56 @@ body {
   color: #0000;
   -webkit-background-clip: text;
   background-clip: text;
+}
+
+.mrf-pin {
+  cursor: grab;
+  touch-action: none;
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+  position: relative;
+}
+
+.mrf-pin-dot {
+  border: 3px solid #fff;
+  border-radius: 9999px;
+  justify-content: center;
+  align-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  transition: transform .15s;
+  display: flex;
+  box-shadow: 0 6px 16px #00000073;
+}
+
+.mrf-pin-stick {
+  background: #fff;
+  border-radius: 0 0 3px 3px;
+  width: 3px;
+  height: .75rem;
+}
+
+.mrf-pin-tag {
+  white-space: nowrap;
+  color: #fff;
+  background: #11100eeb;
+  border-radius: 9999px;
+  margin-top: .3rem;
+  padding: .125rem .5rem;
+  font-size: 11px;
+  font-weight: 600;
+  position: absolute;
+  top: 100%;
+  box-shadow: 0 2px 6px #0006;
+}
+
+.mrf-pin.is-lifted {
+  cursor: grabbing;
+}
+
+.mrf-pin.is-lifted .mrf-pin-dot {
+  transform: translateY(-.5rem) scale(1.08);
 }
 
 @property --tw-translate-x {
